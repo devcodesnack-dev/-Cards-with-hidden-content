@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartas Premium</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scene">
+
+    <!-- Carrusel de tarjetas -->
+    <div class="carousel" id="carousel">
+
+      <div class="card" data-index="0">
+        <div class="card-inner">
+
+          <!-- Cara frontal -->
+          <div class="card-face card-front">
+            <div class="card-shine"></div>
+            <div class="card-top">
+              <span class="card-chip"></span>
+              <span class="card-brand">VIP</span>
+            </div>
+            <div class="card-number">•••• •••• •••• 0918</div>
+            <div class="card-bottom">
+              <div class="card-holder">
+                <span class="label">Titular</span>
+                <span class="value">GOLD MEMBER</span>
+              </div>
+              <div class="card-exp">
+                <span class="label">Válida</span>
+                <span class="value">∞</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cara de reverso -->
+          <div class="card-face card-back">
+            <div class="card-stripe"></div>
+            <div class="card-back-row">
+              <div class="card-signature"></div>
+              <div class="card-cvv">918</div>
+            </div>
+            <div class="card-back-footer">
+              <span class="back-small">Esta tarjeta es propiedad de CodeCanvas Bank.</span>
+              <div class="card-networks">
+                <span class="net-circle net-red"></span>
+                <span class="net-circle net-yellow"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="card" data-index="1">
+        <div class="card-inner">
+
+          <div class="card-face card-front">
+            <div class="card-shine"></div>
+            <div class="card-top">
+              <span class="card-chip"></span>
+              <span class="card-brand">PLATINUM</span>
+            </div>
+            <div class="card-number">•••• •••• •••• 0207</div>
+            <div class="card-bottom">
+              <div class="card-holder">
+                <span class="label">Titular</span>
+                <span class="value">PLATINUM</span>
+              </div>
+              <div class="card-exp">
+                <span class="label">Válida</span>
+                <span class="value">∞</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-face card-back">
+            <div class="card-stripe"></div>
+            <div class="card-back-row">
+              <div class="card-signature"></div>
+              <div class="card-cvv">207</div>
+            </div>
+            <div class="card-back-footer">
+              <span class="back-small">Esta tarjeta es propiedad de CodeCanvas Bank.</span>
+              <div class="card-networks">
+                <span class="net-circle net-blue"></span>
+                <span class="net-circle net-gray"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="card" data-index="2">
+        <div class="card-inner">
+
+          <div class="card-face card-front">
+            <div class="card-shine"></div>
+            <div class="card-top">
+              <span class="card-chip"></span>
+              <span class="card-brand">BLACK</span>
+            </div>
+            <div class="card-number">•••• •••• •••• 1182</div>
+            <div class="card-bottom">
+              <div class="card-holder">
+                <span class="label">Titular</span>
+                <span class="value">BLACK CARD</span>
+              </div>
+              <div class="card-exp">
+                <span class="label">Válida</span>
+                <span class="value">∞</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-face card-back">
+            <div class="card-stripe"></div>
+            <div class="card-back-row">
+              <div class="card-signature"></div>
+              <div class="card-cvv">182</div>
+            </div>
+            <div class="card-back-footer">
+              <span class="back-small">Esta tarjeta es propiedad de CodeCanvas Bank.</span>
+              <div class="card-networks">
+                <span class="net-circle net-light"></span>
+                <span class="net-circle net-dark"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Tarjeta oculta: solo aparece tras desbloquear el secreto -->
+      <div class="card card-founder" data-index="3">
+        <div class="card-inner">
+
+          <div class="card-face card-front">
+            <div class="card-shine"></div>
+            <div class="card-holo"></div>
+            <div class="card-top">
+              <span class="card-chip"></span>
+              <span class="card-brand">FOUNDER'S EDITION</span>
+            </div>
+            <div class="card-number">•••• •••• •••• ????</div>
+            <div class="card-bottom">
+              <div class="card-holder">
+                <span class="label">Titular</span>
+                <span class="value">DESBLOQUEADO</span>
+              </div>
+              <div class="card-exp">
+                <span class="label">Edición</span>
+                <span class="value">01/01</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-face card-back">
+            <div class="card-holo"></div>
+            <div class="card-back-content">
+              <p class="back-quote">while (alive) {<br>&nbsp;&nbsp;code();<br>&nbsp;&nbsp;coffee();<br>}</p>
+              <span class="back-tag">// nunca dejes de construir</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navegación -->
+    <div class="nav">
+      <button class="nav-btn" id="prevBtn">‹</button>
+      <div class="dots" id="dots"></div>
+      <button class="nav-btn" id="nextBtn">›</button>
+    </div>
+
+    <p class="flip-hint">Toca la tarjeta para girarla</p>
+
+  </div>
+
+  <!-- Mensaje secreto, oculto por defecto -->
+  <div class="secret" id="secret">
+    <p id="secretText"></p>
+  </div>
+
+  <!-- Capa de transformación dramática al desbloquear -->
+  <div class="unlock-flash" id="unlockFlash"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
